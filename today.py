@@ -15,7 +15,7 @@ WIDTH = 62  # characters in each info line
 
 # Edit these to change what the card says.
 INFO = [
-    ("OS", "macOS"),
+    ("OS", "macOS 27, iOS 27, watchOS 26"),
     ("Uptime", "{uptime}"),
     ("IDE", "Xcode, Claude Code, Arduino IDE"),
     ("Loves", "coding 💜"),
