@@ -14,7 +14,7 @@
       <a href="https://github.com/Matcub/ficwaffle.github.io">View code</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://matcub.github.io/BestNature.github.io/">🌿 Чиста природа</a></h3>
+      <h3><a href="https://matcub.github.io/BestNature.github.io/">🌿 Best nature</a></h3>
       A Bulgarian website about plants, animals and protecting nature, made with a friend.<br><br>
       <a href="https://github.com/Matcub/BestNature.github.io">View code</a>
     </td>
