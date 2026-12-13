@@ -6,7 +6,7 @@ Ask me about C and Python. Fun fact: I'm very smart.
 ## Projects
 
 - **[School helper](https://matcub.github.io/ficwaffle.github.io/)**: German-English flashcards and a to-do list for school. ([code](https://github.com/Matcub/ficwaffle.github.io))
-- **[Чиста природа](https://matcub.github.io/BestNature.github.io/)** (Clean Nature): a Bulgarian website about plants, animals and protecting nature, made with a friend. ([code](https://github.com/Matcub/BestNature.github.io))
+- **[Best nature](https://matcub.github.io/BestNature.github.io/)**: a Bulgarian website about plants, animals and protecting nature, made with a friend. ([code](https://github.com/Matcub/BestNature.github.io))
 
 ## What I use
 
