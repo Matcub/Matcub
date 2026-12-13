@@ -6,23 +6,30 @@
 
 </div>
 
-```cpp
-// about_me.cpp
-#include <iostream>
-#include <string>
+```c
+// about_me.c
+#include <stdio.h>
 
 struct Matey {
-    std::string loves      = "coding 💜";
-    std::string builds[3]  = {"websites", "apps", "games"};
-    std::string learning[2] = {"AI", "C++"};
-    std::string askMeAbout[2] = {"C", "Python"};
-    std::string funFact    = "I'm very smart";
+    const char *loves;
+    const char *builds[3];
+    const char *learning[2];
+    const char *ask_me_about[2];
+    const char *fun_fact;
 };
 
-int main() {
-    Matey me;
-    while (true) {
-        std::cout << "code, sleep, repeat\n";  // my favourite loop
+int main(void) {
+    struct Matey me = {
+        .loves        = "coding 💜",
+        .builds       = {"websites", "apps", "games"},
+        .learning     = {"AI", "C++"},
+        .ask_me_about = {"C", "Python"},
+        .fun_fact     = "I'm very smart",
+    };
+
+    printf("I love %s\n", me.loves);
+    while (1) {
+        printf("code, sleep, repeat\n");  // my favourite loop
     }
 }
 ```
