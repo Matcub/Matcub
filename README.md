@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
+  <img src="light_mode.svg" alt="Matey's profile card: an ASCII-art portrait next to a terminal-style list of OS, uptime, editors, languages, hobbies and GitHub stats">
+</picture>
+
 # Hi, I'm Matey 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=50FA7B&center=true&vCenter=true&width=560&lines=%3E+I+love+coding+%F0%9F%92%9C;%3E+while+(awake)+%7B+code()+%7D;%3E+building+websites%2C+apps+and+games;%3E+learning+AI+and+C%2B%2B" alt="I love coding. while (awake) { code() }. Building websites, apps and games. Learning AI and C++.">

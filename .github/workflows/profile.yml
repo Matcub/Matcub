@@ -1,0 +1,32 @@
+name: Profile card
+
+# Redraws dark_mode.svg and light_mode.svg so the uptime and stats stay current.
+on:
+  schedule:
+    - cron: "0 3 * * *" # every day at 03:00 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [today.py, ascii_dark.txt, ascii_light.txt]
+
+permissions:
+  contents: write
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Draw the card
+        run: python3 today.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Commit if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dark_mode.svg light_mode.svg
+          git diff --cached --quiet || (git commit -m "Update profile card" && git push)
