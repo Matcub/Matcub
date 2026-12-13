@@ -2,9 +2,34 @@
 
 # Hi, I'm Matey 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=520&lines=I+build+websites+and+apps;Learning+AI+and+C%2B%2B;Ask+me+about+C+and+Python;Fun+fact%3A+I'm+very+smart" alt="I build websites and apps, I'm learning AI and C++, ask me about C and Python. Fun fact: I'm very smart.">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=50FA7B&center=true&vCenter=true&width=560&lines=%3E+I+love+coding+%F0%9F%92%9C;%3E+while+(awake)+%7B+code()+%7D;%3E+building+websites%2C+apps+and+games;%3E+learning+AI+and+C%2B%2B" alt="I love coding. while (awake) { code() }. Building websites, apps and games. Learning AI and C++.">
 
-## 🚀 Projects
+</div>
+
+```cpp
+// about_me.cpp
+#include <iostream>
+#include <string>
+
+struct Matey {
+    std::string loves      = "coding 💜";
+    std::string builds[3]  = {"websites", "apps", "games"};
+    std::string learning[2] = {"AI", "C++"};
+    std::string askMeAbout[2] = {"C", "Python"};
+    std::string funFact    = "I'm very smart";
+};
+
+int main() {
+    Matey me;
+    while (true) {
+        std::cout << "code, sleep, repeat\n";  // my favourite loop
+    }
+}
+```
+
+<div align="center">
+
+### `$ ls ~/projects`
 
 <table>
   <tr>
@@ -14,14 +39,14 @@
       <a href="https://github.com/Matcub/ficwaffle.github.io">View code</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://matcub.github.io/BestNature.github.io/">🌿 Best nature</a></h3>
+      <h3><a href="https://matcub.github.io/BestNature.github.io/">🌿 Чиста природа</a></h3>
       A Bulgarian website about plants, animals and protecting nature, made with a friend.<br><br>
       <a href="https://github.com/Matcub/BestNature.github.io">View code</a>
     </td>
   </tr>
 </table>
 
-## 🐍 Snake
+### `$ ./snake`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Matcub/Matcub/output/snake-dark.svg">
@@ -30,36 +55,28 @@
 
 <sub>This is my GitHub activity from the last year: each square is a day, and the greener it is, the more I coded. The snake eats them. It's redrawn every day.</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Matcub&hide_border=true&theme=dark&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa">
-  <img src="https://streak-stats.demolab.com/?user=Matcub&hide_border=true&ring=7c3aed&fire=7c3aed&currStreakLabel=7c3aed" alt="My total contributions, current streak and longest streak">
-</picture>
+<img src="https://streak-stats.demolab.com/?user=Matcub&theme=dracula&hide_border=true" alt="My total contributions, current streak and longest streak">
 
-## 🛠️ What I use
+### `$ cat languages.txt`
 
 <img src="https://skillicons.dev/icons?i=c,cpp,py,swift,js,html,css&perline=7" alt="C, C++, Python, Swift, JavaScript, HTML, CSS">
 
-## 🔌 My gear
+### `$ lsusb  # my gear`
 
-<img src="https://img.shields.io/badge/Raspberry_Pi-7c3aed?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
-<img src="https://img.shields.io/badge/ESP32-7c3aed?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32">
-<img src="https://img.shields.io/badge/Arduino-7c3aed?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
-<img src="https://img.shields.io/badge/Pi--hole-7c3aed?style=for-the-badge&logo=pihole&logoColor=white" alt="Pi-hole"><br>
-<img src="https://img.shields.io/badge/NVIDIA-6d28d9?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA">
-<img src="https://img.shields.io/badge/AMD-6d28d9?style=for-the-badge&logo=amd&logoColor=white" alt="AMD">
-<img src="https://img.shields.io/badge/Xbox-6d28d9?style=for-the-badge" alt="Xbox">
-<img src="https://img.shields.io/badge/Steam-6d28d9?style=for-the-badge&logo=steam&logoColor=white" alt="Steam">
-<img src="https://img.shields.io/badge/Meta-6d28d9?style=for-the-badge&logo=meta&logoColor=white" alt="Meta">
+<img src="https://img.shields.io/badge/Raspberry_Pi-282a36?style=for-the-badge&logo=raspberrypi&logoColor=bd93f9" alt="Raspberry Pi">
+<img src="https://img.shields.io/badge/ESP32-282a36?style=for-the-badge&logo=espressif&logoColor=bd93f9" alt="ESP32">
+<img src="https://img.shields.io/badge/Arduino-282a36?style=for-the-badge&logo=arduino&logoColor=bd93f9" alt="Arduino">
+<img src="https://img.shields.io/badge/Pi--hole-282a36?style=for-the-badge&logo=pihole&logoColor=bd93f9" alt="Pi-hole">
+<img src="https://img.shields.io/badge/Steam-282a36?style=for-the-badge&logo=steam&logoColor=bd93f9" alt="Steam">
 
-## 🎧 Now playing
+### `$ spotify --now-playing`
 
-<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31mfqueq537tlq3bqmtegqm5e7ki&redirect=true"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31mfqueq537tlq3bqmtegqm5e7ki&cover_image=true&theme=novatorem&show_offline=true&profanity=true&bar_color=8b5cf6" alt="What I'm listening to on Spotify"></a>
+<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31mfqueq537tlq3bqmtegqm5e7ki&redirect=true"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31mfqueq537tlq3bqmtegqm5e7ki&cover_image=true&theme=novatorem&show_offline=true&profanity=true&bar_color=bd93f9" alt="What I'm listening to on Spotify"></a>
 
-## 📊 Stats
+### `$ git log --stats`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=Matcub&include_all_commits=true&hide_rank=true&show_icons=true&hide_border=true&theme=github_dark&title_color=a78bfa&icon_color=a78bfa">
-  <img src="https://github-readme-stats.shion.dev/api?username=Matcub&include_all_commits=true&hide_rank=true&show_icons=true&hide_border=true&title_color=7c3aed&icon_color=7c3aed" alt="Matey's GitHub stats">
-</picture>
+<img src="https://github-readme-stats.shion.dev/api?username=Matcub&include_all_commits=true&hide_rank=true&show_icons=true&hide_border=true&theme=dracula" alt="Matey's GitHub stats">
+
+<sub><code>// thanks for visiting! ⭐</code></sub>
 
 </div>
