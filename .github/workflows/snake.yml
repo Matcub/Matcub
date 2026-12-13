@@ -25,7 +25,10 @@ jobs:
 
       - name: Publish to the output branch
         run: |
-          cd dist
+          # snk writes dist/ as root, so publish from a copy we own
+          mkdir out
+          cp dist/*.svg out/
+          cd out
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
