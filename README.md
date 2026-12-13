@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:2563eb&height=200&section=header&text=Matey%20Petkov&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=websites%20%E2%80%A2%20apps%20%E2%80%A2%20games&descAlignY=58&descSize=18&animation=fadeIn" alt="Matey Petkov" width="100%">
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Matey+%F0%9F%91%8B;I+build+websites+and+apps;Learning+AI+and+C%2B%2B;Ask+me+about+C+and+Python;Fun+fact%3A+I'm+very+smart" alt="Hi, I'm Matey. I build websites and apps, I'm learning AI and C++, ask me about C and Python. Fun fact: I'm very smart.">
+# Hi, I'm Matey 👋
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=520&lines=I+build+websites+and+apps;Learning+AI+and+C%2B%2B;Ask+me+about+C+and+Python;Fun+fact%3A+I'm+very+smart" alt="I build websites and apps, I'm learning AI and C++, ask me about C and Python. Fun fact: I'm very smart.">
 
 ## 🚀 Projects
 
@@ -26,6 +26,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Matcub/Matcub/output/snake-dark.svg">
   <img src="https://raw.githubusercontent.com/Matcub/Matcub/output/snake.svg" alt="A snake eating my GitHub contribution graph">
+</picture>
+
+<sub>This is my GitHub activity from the last year: each square is a day, and the greener it is, the more I coded. The snake eats them. It's redrawn every day.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Matcub&hide_border=true&theme=dark&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa">
+  <img src="https://streak-stats.demolab.com/?user=Matcub&hide_border=true&ring=7c3aed&fire=7c3aed&currStreakLabel=7c3aed" alt="My total contributions, current streak and longest streak">
 </picture>
 
 ## 🛠️ What I use
@@ -56,5 +63,3 @@
 </picture>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:2563eb&height=110&section=footer" alt="" width="100%">
