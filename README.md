@@ -51,9 +51,9 @@ int main(void) {
       <a href="https://github.com/Matcub/ficwaffle.github.io">View code</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://matcub.github.io/BestNature.github.io/">🌿 Best nature</a></h3>
-      A Bulgarian website about plants, animals and protecting nature, made with a friend.<br><br>
-      <a href="https://github.com/Matcub/BestNature.github.io">View code</a>
+      <h3><a href="https://github.com/Matcub/crown-lock">🔐 Crown Lock</a></h3>
+      An Apple Watch game where you crack combination locks by feel: turn the Digital Crown and feel for the tick. With an iPhone companion app.<br><br>
+      <a href="https://github.com/Matcub/crown-lock">View code</a>
     </td>
   </tr>
 </table>
